@@ -271,6 +271,50 @@
     {
       "week": "2026-11-20",
       "candidates": []
+    },
+    {
+      "week": "2026-11-27",
+      "candidates": [
+        {
+          "rsi": 51.69994312783135,
+          "pe": 6.791478176129257,
+          "price": 105.19999694824219,
+          "volume_ratio": 0.7177372225845035,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "ema_distance": 1.2411055545785699,
+          "symbol": "ALARK"
+        },
+        {
+          "rsi": 53.63257046572686,
+          "pe": 13.465138043986897,
+          "price": 287.75,
+          "volume_ratio": 0.935735360744494,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "ema_distance": 3.592523059380115,
+          "symbol": "TAVHL"
+        },
+        {
+          "rsi": 54.82534808657305,
+          "pe": 11.196078506170535,
+          "price": 11.420000076293945,
+          "volume_ratio": 0.9273536771623614,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "ema_distance": 5.178902831040366,
+          "symbol": "AKSA"
+        }
+      ]
     }
   ]
 }
