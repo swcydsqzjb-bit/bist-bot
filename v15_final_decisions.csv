@@ -1,3 +1,3 @@
 ﻿rank,symbol,close,model_mode,v14_score,v14_decision,learned_component_score,dna_confidence,positive_rate_5d,average_result_5d,v15_score,v15_decision,v8_score,smart_money_score,institutional_score,dna_classification,positive_reasons,risk_reasons
-1,HKTM,12.42,LEARNED,53.28,ELE,42.61,82.0,48.0,0.66,49.11,V15 ELE,66.73,78.0,74.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f
-2,BRISA,72.65,LEARNED,43.14,ELE,42.96,80.28,40.0,-2.68,45.06,V15 ELE,67.25,74.0,81.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,DZGYO,7.39,LEARNED,51.48,ELE,42.4,68.82,48.0,0.06,47.28,V15 ELE,67.62,72.0,79.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f
+2,AHGAZ,46.24,LEARNED,42.99,ELE,44.74,82.54,36.0,-1.05,46.3,V15 ELE,72.82,77.0,81.0,ZAYIF DNA,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
