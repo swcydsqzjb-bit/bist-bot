@@ -4,13 +4,13 @@
   "selected_count": 30,
   "max_candidates": 30,
   "regime": "PANİK",
-  "regime_confidence": 99.79,
+  "regime_confidence": 99.56,
   "timing_data_count": 2,
   "selected_timing_data_count": 0,
   "risk_data_count": 2,
   "selected_risk_data_count": 0,
   "top_symbol": "ENTRA",
-  "top_score": 99.46,
+  "top_score": 99.38,
   "rsi_usage": "DISABLED",
   "version": "V33.2"
 }

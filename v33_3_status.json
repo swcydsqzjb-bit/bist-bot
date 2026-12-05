@@ -12,10 +12,10 @@
   "timing_available_count": 0,
   "timing_missing_count": 10,
   "regime": "PANİK",
-  "regime_confidence": 99.79,
-  "top_symbol": "GMTAS",
+  "regime_confidence": 99.56,
+  "top_symbol": "MOBTL",
   "top_decision": "AKTİF İZLEME",
-  "top_score": 86.26,
+  "top_score": 89.38,
   "rsi_usage": "DISABLED",
   "version": "V33.3"
 }
