@@ -286,7 +286,11 @@
             "Güçlü haftalık kapanış"
           ],
           "ema_distance": 1.2411055545785699,
-          "symbol": "ALARK"
+          "symbol": "ALARK",
+          "outcome": {
+            "week": "2026-12-04",
+            "return_pct": 3.9923999044439995
+          }
         },
         {
           "rsi": 53.63257046572686,
@@ -299,7 +303,11 @@
             "Güçlü haftalık kapanış"
           ],
           "ema_distance": 3.592523059380115,
-          "symbol": "TAVHL"
+          "symbol": "TAVHL",
+          "outcome": {
+            "week": "2026-12-04",
+            "return_pct": 0.26064291920069316
+          }
         },
         {
           "rsi": 54.82534808657305,
@@ -312,7 +320,70 @@
             "Güçlü haftalık kapanış"
           ],
           "ema_distance": 5.178902831040366,
-          "symbol": "AKSA"
+          "symbol": "AKSA",
+          "outcome": {
+            "week": "2026-12-04",
+            "return_pct": -10.683014526079814
+          }
+        }
+      ]
+    },
+    {
+      "week": "2026-12-04",
+      "candidates": [
+        {
+          "rsi": 51.88786245876396,
+          "pe": 11.904761904761905,
+          "price": 7.5,
+          "volume_ratio": 2.5043915617351873,
+          "score": 3,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış",
+            "Hacimli yükseliş"
+          ],
+          "ema_distance": 3.282675747273367,
+          "symbol": "DZGYO"
+        },
+        {
+          "rsi": 54.67469199582269,
+          "pe": 11.526316090633994,
+          "price": 2.190000057220459,
+          "volume_ratio": 2.2218557572222895,
+          "score": 3,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış",
+            "Hacimli yükseliş"
+          ],
+          "ema_distance": 9.625124152701648,
+          "symbol": "MHRGY"
+        },
+        {
+          "rsi": 53.72037994037821,
+          "pe": 10.118306351183064,
+          "price": 81.25,
+          "volume_ratio": 0.7080832219622123,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "ema_distance": 3.092480059359759,
+          "symbol": "CCOLA"
+        },
+        {
+          "rsi": 54.845394050106016,
+          "pe": 7.062621144343376,
+          "price": 109.4000015258789,
+          "volume_ratio": 0.7880276699855057,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "ema_distance": 4.755977614468132,
+          "symbol": "ALARK"
         }
       ]
     }
