@@ -1,3 +1,4 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,DZGYO,7.39,PANİK,99.56,2,99.83,88.39,PÄ°YASA LÄ°DERÄ°,89.11,93.52,83.89,83.59,47.37,V15 ELE,-3.0,55.86,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde yüksek kalite | Panik rejiminde piyasa liderliği
-2,AHGAZ,46.24,PANİK,99.56,14,97.84,78.28,PÄ°YASA LÄ°DERÄ°,86.69,87.47,47.93,81.76,46.25,V15 ELE,-3.0,52.22,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde yüksek kalite | Panik rejiminde piyasa liderliği
+1,DZGYO,7.5,PANİK,88.43,3,99.67,87.22,PÄ°YASA LÄ°DERÄ°,88.26,96.67,90.28,66.19,48.87,V15 ELE,-6.0,53.61,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde piyasa liderliği
+2,AHGAZ,46.82,PANİK,88.43,21,96.68,79.27,PÄ°YASA LÄ°DERÄ°,87.84,90.7,57.34,69.34,50.9,V15 ELE,-6.0,52.84,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde piyasa liderliği
+3,HKTM,12.8,PANİK,88.43,7,99.0,85.0,PÄ°YASA LÄ°DERÄ°,89.23,95.15,70.04,77.16,48.41,V15 ELE,-6.0,52.65,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde piyasa liderliği
