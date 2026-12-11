@@ -1,4 +1,2 @@
 ﻿rank,symbol,close,classification,v8_score,smart_money_score,institutional_score,dna_classification,dna_confidence,positive_rate_5d,hit_3pct_5d_rate,average_result_5d,weight_mode,raw_score,positive_bonus,risk_penalty,v14_score,v14_decision,positive_reasons,risk_reasons
-1,AHGAZ,46.82,V8 İZLEME,70.85,78.0,77.0,ZAYIF DNA,82.74,48.0,48.0,1.28,BASE,66.73,4.5,15.0,56.23,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri olumlu,Market DNA zayÄ±f
-2,HKTM,12.8,V8 İZLEME,71.88,81.0,78.0,ZAYIF DNA,80.34,44.0,60.0,-0.08,BASE,66.49,3.0,21.0,48.49,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,DZGYO,7.5,V8 GÜÇLÜ,77.64,88.0,95.0,ZAYIF DNA,66.74,44.0,44.0,-0.28,BASE,66.03,0.0,21.0,45.03,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,DZGYO,7.34,V8 İZLEME,69.1,72.0,98.0,ZAYIF DNA,70.42,48.0,64.0,-0.86,BASE,64.13,3.0,21.0,46.13,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif

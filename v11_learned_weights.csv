@@ -1,11 +1,11 @@
 ﻿feature,sample_count,correlation_with_5d,absolute_signal,normalized_weight,direction,message
-rsi,392,0.1455,0.14550118865423725,25.65,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-ema20_distance,392,0.1277,0.12767889620425357,22.51,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-relationship_score,165,-0.0746,0.07456194804343438,13.14,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-volume_ratio,392,0.0528,0.052833773672062566,9.31,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-smart_money_score,392,0.0485,0.048503215425001085,8.55,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-historical_support_score,227,-0.0416,0.0416414203212476,7.34,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-institutional_score,392,-0.0392,0.039164339958743376,6.9,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-prediction_score,165,-0.0257,0.025738977123798662,4.54,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-live_confirmation_score,165,0.0076,0.007552784916015458,1.33,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
-v8_score,392,0.0042,0.004157280251682945,0.73,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+rsi,398,0.1464,0.1463961981987889,28.21,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+ema20_distance,398,0.1249,0.12491796586727906,24.07,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+relationship_score,166,-0.062,0.06200987146685625,11.95,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+smart_money_score,398,0.0524,0.05241562764719574,10.1,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+historical_support_score,232,-0.044,0.04403276540214032,8.49,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+institutional_score,398,-0.0365,0.03648351524959721,7.03,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+volume_ratio,398,0.0353,0.035278511759488304,6.8,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+v8_score,398,0.0089,0.008903550065437934,1.72,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+prediction_score,166,-0.0052,0.005234172988347288,1.01,negatif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.
+live_confirmation_score,166,0.0032,0.0032334521284923803,0.62,pozitif,Ilk asama korelasyon agirligi; otomatik al-sat karari degildir.

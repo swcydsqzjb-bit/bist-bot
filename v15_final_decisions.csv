@@ -1,4 +1,2 @@
 ﻿rank,symbol,close,model_mode,v14_score,v14_decision,learned_component_score,dna_confidence,positive_rate_5d,average_result_5d,v15_score,v15_decision,v8_score,smart_money_score,institutional_score,dna_classification,positive_reasons,risk_reasons
-1,AHGAZ,46.82,LEARNED,56.23,ELE,43.93,82.74,48.0,1.28,50.9,V15 ELE,70.85,78.0,77.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri olumlu,Market DNA zayÄ±f
-2,DZGYO,7.5,LEARNED,45.03,ELE,49.59,66.74,44.0,-0.28,48.87,V15 ELE,77.64,88.0,95.0,ZAYIF DNA,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,HKTM,12.8,LEARNED,48.49,ELE,44.82,80.34,44.0,-0.08,48.41,V15 ELE,71.88,81.0,78.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,DZGYO,7.34,LEARNED,46.13,ELE,45.28,70.42,48.0,-0.86,47.2,V15 ELE,69.1,72.0,98.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
