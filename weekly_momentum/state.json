@@ -343,7 +343,11 @@
             "Hacimli yükseliş"
           ],
           "ema_distance": 3.282675747273367,
-          "symbol": "DZGYO"
+          "symbol": "DZGYO",
+          "outcome": {
+            "week": "2026-12-11",
+            "return_pct": 0.6666692097981874
+          }
         },
         {
           "rsi": 54.67469199582269,
@@ -357,7 +361,11 @@
             "Hacimli yükseliş"
           ],
           "ema_distance": 9.625124152701648,
-          "symbol": "MHRGY"
+          "symbol": "MHRGY",
+          "outcome": {
+            "week": "2026-12-11",
+            "return_pct": -0.456620557167875
+          }
         },
         {
           "rsi": 53.72037994037821,
@@ -370,7 +378,11 @@
             "Güçlü haftalık kapanış"
           ],
           "ema_distance": 3.092480059359759,
-          "symbol": "CCOLA"
+          "symbol": "CCOLA",
+          "outcome": {
+            "week": "2026-12-11",
+            "return_pct": -5.10769418569712
+          }
         },
         {
           "rsi": 54.845394050106016,
@@ -383,7 +395,70 @@
             "Güçlü haftalık kapanış"
           ],
           "ema_distance": 4.755977614468132,
-          "symbol": "ALARK"
+          "symbol": "ALARK",
+          "outcome": {
+            "week": "2026-12-11",
+            "return_pct": -8.135284645104491
+          }
+        }
+      ]
+    },
+    {
+      "week": "2026-12-11",
+      "candidates": [
+        {
+          "rsi": 52.488399328134335,
+          "pe": 11.984127286880735,
+          "price": 7.550000190734863,
+          "volume_ratio": 1.4631583333913725,
+          "score": 3,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış",
+            "Hacimli yükseliş"
+          ],
+          "ema_distance": 3.579479175993572,
+          "symbol": "DZGYO"
+        },
+        {
+          "rsi": 52.412260675172774,
+          "pe": 8.457595526561045,
+          "price": 272.25,
+          "volume_ratio": 1.602729043099779,
+          "score": 3,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış",
+            "Hacimli yükseliş"
+          ],
+          "ema_distance": 4.355766845387521,
+          "symbol": "TOASO"
+        },
+        {
+          "rsi": 52.640258374401654,
+          "pe": 11.888348202216815,
+          "price": 439.75,
+          "volume_ratio": 0.690904271953115,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "ema_distance": 2.275257299242961,
+          "symbol": "MPARK"
+        },
+        {
+          "rsi": 54.843228035989505,
+          "pe": 13.628919045390735,
+          "price": 291.25,
+          "volume_ratio": 0.8412042393052593,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "ema_distance": 4.025577806110459,
+          "symbol": "TAVHL"
         }
       ]
     }
