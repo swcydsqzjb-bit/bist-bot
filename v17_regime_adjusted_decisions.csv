@@ -1,2 +1,2 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,MPARK,455.5,YATAY,76.52,13,98.02,81.97,PÄ°YASA LÄ°DERÄ°,85.9,89.1,64.2,82.84,44.93,V15 ELE,4.0,59.3,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
+1,EGEGY,21.24,YATAY,73.99,17,97.36,81.26,PÄ°YASA LÄ°DERÄ°,88.66,84.51,79.52,64.64,50.11,V15 ELE,2.0,60.83,V17 TEMKİNLİ İZLEME,Yatay rejimde hacim birikimi

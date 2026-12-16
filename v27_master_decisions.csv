@@ -1,2 +1,2 @@
 ﻿v27_rank,symbol,v27_decision,v27_master_score,v27_reason,optimized_weight_pct,optimizer_score,portfolio_role,v22_signal_state,v22_signal_score,v24_state,v24_score,quality_score,reliability_class,consensus_score,risk_class,risk_score,regime,market_percentile,best_horizon_days,timing_confidence,expected_return,downside_20pct,upside_80pct,close,reference_price
-1,MPARK,ELE,36.8,Beklenen istatistiksel sonuç pozitif değil,0.0,0.0,,ELE,48.87,TEYİT BEKLE,50.0,50.0,YENİ,37.25,ORTA,30.0,YATAY,98.02,1,91.4,-0.7,-2.97,1.85,455.5,455.5
+1,EGEGY,ELE,41.81,V22 sinyal motoru adayı elemiş durumda,0.0,0.0,,ELE,56.89,TEYİT BEKLE,50.0,50.0,YENİ,48.74,ORTA,30.0,YATAY,97.36,5,96.08,2.42,-3.07,7.32,21.24,21.24
