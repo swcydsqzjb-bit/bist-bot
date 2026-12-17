@@ -1,11 +1,11 @@
 ﻿feature,base_weight,recommended_weight,change,sample_count,correlation_5d,spread_5d,direction
 v8_score,20.0,19.528,-0.472,404,0.00938,-1.019,AZALT
-smart_money_score,18.0,17.782,-0.218,827,0.01779,-0.578,KORU
+smart_money_score,18.0,17.781,-0.219,830,0.01755,-0.579,KORU
 institutional_score,16.0,15.248,-0.752,404,-0.03335,-1.236,AZALT
 historical_support_score,12.0,11.184,-0.816,237,-0.05045,-1.227,AZALT
 prediction_score,10.0,9.731,-0.269,167,-0.00448,-0.502,KORU
 live_confirmation_score,8.0,7.564,-0.436,167,0.00327,-0.897,AZALT
 relationship_score,6.0,5.567,-0.433,167,-0.06036,-0.382,AZALT
-rsi,4.0,5.486,1.486,827,0.11178,2.078,ARTIR
-volume_ratio,4.0,3.844,-0.156,827,-0.00226,-0.294,KORU
-ema20_distance,2.0,2.54,0.54,827,0.05322,0.655,ARTIR
+rsi,4.0,5.477,1.477,830,0.11138,2.064,ARTIR
+volume_ratio,4.0,3.846,-0.154,830,-0.00213,-0.291,KORU
+ema20_distance,2.0,2.542,0.542,830,0.05331,0.658,ARTIR
