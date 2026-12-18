@@ -1,2 +1,4 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,BLUME,32.1,PANİK,100.0,9,98.68,83.4,PÄ°YASA LÄ°DERÄ°,89.89,95.17,70.29,66.79,53.61,V15 GERÄ° ÃEKTÄ°,-6.0,55.95,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde piyasa liderliği
+1,BLUME,32.56,YATAY,75.98,30,95.21,79.47,PÄ°YASA LÄ°DERÄ°,83.86,93.77,46.45,84.5,57.13,V15 GERÄ° ÃEKTÄ°,4.0,67.38,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
+2,BIMAS,392.25,YATAY,75.98,8,98.84,83.67,PÄ°YASA LÄ°DERÄ°,87.45,91.32,66.4,83.38,45.44,V15 ELE,4.0,60.14,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
+3,DZGYO,7.22,YATAY,75.98,63,89.75,73.13,GÃÃLÃ,68.51,82.21,80.64,57.88,39.33,V15 ELE,2.0,50.79,V17 ELE,Yatay rejimde hacim birikimi

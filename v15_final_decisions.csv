@@ -1,2 +1,4 @@
 ﻿rank,symbol,close,model_mode,v14_score,v14_decision,learned_component_score,dna_confidence,positive_rate_5d,average_result_5d,v15_score,v15_decision,v8_score,smart_money_score,institutional_score,dna_classification,positive_reasons,risk_reasons
-1,BLUME,32.1,LEARNED,71.75,ONAYLI Ä°ZLEME,40.66,74.05,60.0,1.0,53.61,V15 GERÄ° ÃEKTÄ°,68.06,83.0,50.0,ORTA DNA,5 gÃ¼nlÃ¼k pozitif oranÄ± olumlu | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri olumlu,
+1,BLUME,32.56,LEARNED,75.64,ONAYLI Ä°ZLEME,43.56,78.63,64.0,1.96,57.13,V15 GERÄ° ÃEKTÄ°,69.6,81.0,72.0,ORTA DNA,5 gÃ¼nlÃ¼k pozitif oranÄ± olumlu | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri olumlu,
+2,BIMAS,392.25,LEARNED,45.54,ELE,41.87,79.69,40.0,-1.15,45.44,V15 ELE,69.04,75.0,68.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+3,DZGYO,7.22,LEARNED,32.48,ELE,41.6,73.88,16.0,-10.58,39.33,V15 ELE,65.14,65.0,86.0,ZAYIF DNA,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif

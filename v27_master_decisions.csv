@@ -1,2 +1,2 @@
 ﻿v27_rank,symbol,v27_decision,v27_master_score,v27_reason,optimized_weight_pct,optimizer_score,portfolio_role,v22_signal_state,v22_signal_score,v24_state,v24_score,quality_score,reliability_class,consensus_score,risk_class,risk_score,regime,market_percentile,best_horizon_days,timing_confidence,expected_return,downside_20pct,upside_80pct,close,reference_price
-1,BLUME,ELE,35.86,Beklenen istatistiksel sonuç pozitif değil,0.0,0.0,,ELE,47.67,TEYİT BEKLE,50.0,50.0,YENİ,48.67,ORTA,46.0,PANİK,98.68,1,85.29,-0.47,-2.97,2.1,32.1,32.1
+1,BLUME,ELE,44.97,Beklenen istatistiksel sonuç pozitif değil,0.0,0.0,,ELE,61.32,TEYİT BEKLE,50.0,50.0,YENİ,64.52,DÜŞÜK,15.0,YATAY,95.21,1,89.36,-0.06,-2.66,2.74,32.56,32.56
