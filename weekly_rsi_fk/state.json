@@ -828,7 +828,11 @@
             "Güçlü haftalık kapanış"
           ],
           "symbol": "LILAK",
-          "earnings_quarter": "2026-09-30"
+          "earnings_quarter": "2026-09-30",
+          "outcome": {
+            "week": "2026-12-18",
+            "return_pct": 4.069116613739698
+          }
         },
         {
           "rsi": 31.145798100732478,
@@ -841,7 +845,11 @@
             "Hacimli yükseliş"
           ],
           "symbol": "BRKVY",
-          "earnings_quarter": "2026-09-30"
+          "earnings_quarter": "2026-09-30",
+          "outcome": {
+            "week": "2026-12-18",
+            "return_pct": -7.368422391121843
+          }
         },
         {
           "rsi": 32.12437762439073,
@@ -854,7 +862,11 @@
             "Güçlü haftalık kapanış"
           ],
           "symbol": "SNGYO",
-          "earnings_quarter": "2026-09-30"
+          "earnings_quarter": "2026-09-30",
+          "outcome": {
+            "week": "2026-12-18",
+            "return_pct": -5.555561074503923
+          }
         },
         {
           "rsi": 32.14837054356586,
@@ -867,7 +879,11 @@
             "Güçlü haftalık kapanış"
           ],
           "symbol": "DSTKF",
-          "earnings_quarter": "2026-09-30"
+          "earnings_quarter": "2026-09-30",
+          "outcome": {
+            "week": "2026-12-18",
+            "return_pct": -1.7128862155445845
+          }
         },
         {
           "rsi": 37.827754011062716,
@@ -880,10 +896,86 @@
             "Güçlü haftalık kapanış"
           ],
           "symbol": "MOGAN",
-          "earnings_quarter": "2026-09-30"
+          "earnings_quarter": "2026-09-30",
+          "outcome": {
+            "week": "2026-12-18",
+            "return_pct": -6.455866114683162
+          }
         }
       ],
       "created_at": "2026-12-14T10:10:08.846916+03:00"
+    },
+    {
+      "week": "2026-12-18",
+      "candidates": [
+        {
+          "rsi": 29.311702177132716,
+          "pe": 8.131147603519628,
+          "price": 4.960000038146973,
+          "volume_ratio": 3.2926386871535627,
+          "score": 3,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış",
+            "Hacimli yükseliş"
+          ],
+          "symbol": "KRTEK",
+          "earnings_quarter": "2026-09-30"
+        },
+        {
+          "rsi": 23.37544637017521,
+          "pe": 6.802521232797319,
+          "price": 32.380001068115234,
+          "volume_ratio": 1.7095271932478462,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Hacimli yükseliş"
+          ],
+          "symbol": "DGATE",
+          "earnings_quarter": "2026-09-30"
+        },
+        {
+          "rsi": 26.758005256057473,
+          "pe": 5.526153564453125,
+          "price": 17.959999084472656,
+          "volume_ratio": 1.2635512301833,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Hacimli yükseliş"
+          ],
+          "symbol": "YATAS",
+          "earnings_quarter": "2026-09-30"
+        },
+        {
+          "rsi": 26.818902906757344,
+          "pe": 11.327272761951793,
+          "price": 6.230000019073486,
+          "volume_ratio": 0.48273678623834465,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "symbol": "PINSU",
+          "earnings_quarter": "2026-09-30"
+        },
+        {
+          "rsi": 26.906858820375774,
+          "pe": 11.61764719906975,
+          "price": 7.900000095367432,
+          "volume_ratio": 0.35799103660422454,
+          "score": 2,
+          "reasons": [
+            "RSI yükseliyor",
+            "Güçlü haftalık kapanış"
+          ],
+          "symbol": "FADE",
+          "earnings_quarter": "2026-09-30"
+        }
+      ],
+      "created_at": "2026-12-20T23:40:11.580228+03:00"
     }
   ]
 }
