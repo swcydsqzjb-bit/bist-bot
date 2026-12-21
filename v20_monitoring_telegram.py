@@ -12,6 +12,16 @@ def icon(state: str) -> str:
         "PASİF": "🔴",
     }.get(state, "⚪")
 
+def format_level(price_value, reference_price: float) -> str:
+    price = n(price_value)
+    if price <= 0:
+        return "—"
+    if reference_price <= 0:
+        return f"{price:.2f}"
+    change_pct = (price / reference_price - 1) * 100
+    return f"{price:.2f} ({change_pct:+.2f}%)"
+
+
 def main() -> None:
     frame = csv(RESULT_FILE)
     status = js(STATUS_FILE)
@@ -32,20 +42,19 @@ def main() -> None:
 
     for _, row in frame.iterrows():
         state = t(row.get("monitoring_state"))
+        reference_price = n(row.get("reference_price"), n(row.get("close")))
+        rank = int(n(row.get("plan_rank"), n(row.get("monitor_rank"))))
         message += (
-            f"{icon(state)} {int(n(row.get('monitor_rank')))}. {t(row.get('symbol'))}\n"
+            f"{icon(state)} {rank}. {t(row.get('symbol'))}\n"
             f"Durum: {state}\n"
             f"Model ağırlığı: %{n(row.get('model_weight_pct')):.1f}\n"
-            f"Referans fiyat: {n(row.get('close')):.2f}\n"
+            f"Referans fiyat: {format_level(reference_price, 0)}\n"
             f"Yeniden değerlendirme: {int(n(row.get('review_horizon_days')))} işlem günü\n"
             f"Kontrol kuralı: {t(row.get('review_rule'))}\n\n"
             "İstatistiksel takip bölgeleri:\n"
-            f"• Geçersizlik bölgesi: {n(row.get('statistical_invalidation_price')):.2f} "
-            f"({n(row.get('statistical_invalidation_pct')):+.2f}%)\n"
-            f"• İlk gözlem bölgesi: {n(row.get('first_objective_price')):.2f} "
-            f"({n(row.get('first_objective_pct')):+.2f}%)\n"
-            f"• Olumlu senaryo bölgesi: {n(row.get('optimistic_objective_price')):.2f} "
-            f"({n(row.get('optimistic_objective_pct')):+.2f}%)\n"
+            f"• Geçersizlik bölgesi: {format_level(row.get('invalidation_price'), reference_price)}\n"
+            f"• İlk gözlem bölgesi: {format_level(row.get('first_observation_price'), reference_price)}\n"
+            f"• Olumlu senaryo bölgesi: {format_level(row.get('optimistic_price'), reference_price)}\n"
             f"• Risk: {t(row.get('risk_class'))} | {n(row.get('risk_score')):.1f}/100\n"
         )
 
