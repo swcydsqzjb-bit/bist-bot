@@ -15,10 +15,10 @@
   "minimum_pattern_required": 3,
   "matched_candidate_count": 0,
   "mode": "SHADOW",
-  "top_symbol": "BLUME",
+  "top_symbol": "MPARK",
   "top_decision": "PASİF İZLEME",
-  "top_score": 44.97,
-  "top_confidence": 44.62,
+  "top_score": 38.79,
+  "top_confidence": 38.62,
   "rsi_usage": "DISABLED",
   "version": "V32.0"
 }

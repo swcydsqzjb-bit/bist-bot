@@ -1,4 +1,3 @@
 ﻿rank,symbol,close,classification,v8_score,smart_money_score,institutional_score,dna_classification,dna_confidence,positive_rate_5d,hit_3pct_5d_rate,average_result_5d,weight_mode,raw_score,positive_bonus,risk_penalty,v14_score,v14_decision,positive_reasons,risk_reasons
-1,BLUME,32.56,V8 İZLEME,69.6,81.0,72.0,ORTA DNA,78.63,64.0,68.0,1.96,BASE,69.14,6.5,0.0,75.64,ONAYLI Ä°ZLEME,5 gÃ¼nlÃ¼k pozitif oranÄ± olumlu | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri olumlu,
-2,BIMAS,392.25,V8 İZLEME,69.04,75.0,68.0,ZAYIF DNA,79.69,40.0,60.0,-1.15,BASE,63.54,3.0,21.0,45.54,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,DZGYO,7.22,V8 İZLEME,65.14,65.0,86.0,ZAYIF DNA,73.88,16.0,32.0,-10.58,BASE,53.48,0.0,21.0,32.48,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,MPARK,447.75,V8 İZLEME,68.86,83.0,61.0,ZAYIF DNA,78.08,44.0,68.0,0.26,BASE,64.93,3.0,15.0,52.93,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f
+2,DMRGD,7.57,V8 İZLEME,68.61,79.0,78.0,ZAYIF DNA,74.94,48.0,52.0,-0.79,BASE,63.23,3.0,21.0,45.23,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif

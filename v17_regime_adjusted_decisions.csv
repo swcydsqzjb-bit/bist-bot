@@ -1,4 +1,3 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,BLUME,32.56,YATAY,75.98,30,95.21,79.47,PÄ°YASA LÄ°DERÄ°,83.86,93.77,46.45,84.5,57.13,V15 GERÄ° ÃEKTÄ°,4.0,67.38,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
-2,BIMAS,392.25,YATAY,75.98,8,98.84,83.67,PÄ°YASA LÄ°DERÄ°,87.45,91.32,66.4,83.38,45.44,V15 ELE,4.0,60.14,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
-3,DZGYO,7.22,YATAY,75.98,63,89.75,73.13,GÃÃLÃ,68.51,82.21,80.64,57.88,39.33,V15 ELE,2.0,50.79,V17 ELE,Yatay rejimde hacim birikimi
+1,MPARK,447.75,YATAY,73.31,13,98.02,80.56,PÄ°YASA LÄ°DERÄ°,78.8,86.34,64.76,91.6,48.23,V15 ELE,4.0,61.28,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
+2,DMRGD,7.57,YATAY,73.31,25,96.03,79.0,PÄ°YASA LÄ°DERÄ°,84.16,88.4,74.05,59.67,46.47,V15 ELE,2.0,57.58,V17 ELE,Yatay rejimde hacim birikimi
