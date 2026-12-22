@@ -1,3 +1,4 @@
 ﻿rank,symbol,close,classification,v8_score,smart_money_score,institutional_score,dna_classification,dna_confidence,positive_rate_5d,hit_3pct_5d_rate,average_result_5d,weight_mode,raw_score,positive_bonus,risk_penalty,v14_score,v14_decision,positive_reasons,risk_reasons
-1,MPARK,447.75,V8 İZLEME,68.86,83.0,61.0,ZAYIF DNA,78.08,44.0,68.0,0.26,BASE,64.93,3.0,15.0,52.93,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f
-2,DMRGD,7.57,V8 İZLEME,68.61,79.0,78.0,ZAYIF DNA,74.94,48.0,52.0,-0.79,BASE,63.23,3.0,21.0,45.23,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,ENERY,15.81,V8 GÜÇLÜ,75.72,85.0,80.0,KARISIK DNA,80.06,52.0,48.0,-0.47,BASE,68.23,3.0,12.0,59.23,TEMKÄ°NLÄ° Ä°ZLEME,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif
+2,BIMAS,397.75,V8 İZLEME,69.08,72.0,67.0,ZAYIF DNA,79.98,40.0,56.0,-0.26,BASE,63.83,3.0,21.0,45.83,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+3,KONKA,6.54,V8 İZLEME,68.87,78.0,81.0,ZAYIF DNA,82.17,36.0,40.0,-5.08,BASE,59.76,0.0,21.0,38.76,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif

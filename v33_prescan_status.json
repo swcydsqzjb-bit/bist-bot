@@ -4,13 +4,13 @@
   "selected_count": 30,
   "max_candidates": 30,
   "regime": "YATAY",
-  "regime_confidence": 73.31,
-  "timing_data_count": 2,
+  "regime_confidence": 69.64,
+  "timing_data_count": 3,
   "selected_timing_data_count": 2,
-  "risk_data_count": 2,
+  "risk_data_count": 3,
   "selected_risk_data_count": 2,
-  "top_symbol": "AGESA",
-  "top_score": 99.63,
+  "top_symbol": "ENJSA",
+  "top_score": 98.06,
   "rsi_usage": "DISABLED",
   "version": "V33.2"
 }
