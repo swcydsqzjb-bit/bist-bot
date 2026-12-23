@@ -1,4 +1,3 @@
 ﻿rank,symbol,close,classification,v8_score,smart_money_score,institutional_score,dna_classification,dna_confidence,positive_rate_5d,hit_3pct_5d_rate,average_result_5d,weight_mode,raw_score,positive_bonus,risk_penalty,v14_score,v14_decision,positive_reasons,risk_reasons
-1,ENERY,15.81,V8 GÜÇLÜ,75.72,85.0,80.0,KARISIK DNA,80.06,52.0,48.0,-0.47,BASE,68.23,3.0,12.0,59.23,TEMKÄ°NLÄ° Ä°ZLEME,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif
-2,BIMAS,397.75,V8 İZLEME,69.08,72.0,67.0,ZAYIF DNA,79.98,40.0,56.0,-0.26,BASE,63.83,3.0,21.0,45.83,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,KONKA,6.54,V8 İZLEME,68.87,78.0,81.0,ZAYIF DNA,82.17,36.0,40.0,-5.08,BASE,59.76,0.0,21.0,38.76,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,AHGAZ,48.0,V8 İZLEME,69.52,78.0,69.0,ORTA DNA,80.41,60.0,72.0,2.24,BASE,69.37,8.0,0.0,77.37,ONAYLI Ä°ZLEME,5 gÃ¼nlÃ¼k pozitif oranÄ± olumlu | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri gÃ¼Ã§lÃ¼,
+2,ENERY,16.2,V8 GÜÇLÜ,79.28,84.0,93.0,ZAYIF DNA,80.39,32.0,44.0,-1.87,BASE,66.89,0.0,21.0,45.89,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
