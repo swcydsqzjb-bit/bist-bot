@@ -1,8 +1,8 @@
 {
   "status": "ready",
-  "candidate_count": 2,
+  "candidate_count": 3,
   "approved_count": 0,
-  "top_pick": "AHGAZ",
-  "top_pick_score": 60.59,
+  "top_pick": "AGESA",
+  "top_pick_score": 64.32,
   "version": "V20.1"
 }
