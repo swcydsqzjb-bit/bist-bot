@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,classification,v8_score,smart_money_score,institutional_score,dna_classification,dna_confidence,positive_rate_5d,hit_3pct_5d_rate,average_result_5d,weight_mode,raw_score,positive_bonus,risk_penalty,v14_score,v14_decision,positive_reasons,risk_reasons
-1,AGESA,207.1,V8 GÜÇLÜ,78.79,89.0,88.0,ORTA DNA,77.48,64.0,60.0,1.91,BASE,73.4,6.5,0.0,79.9,GÃÃLÃ ONAY,5 gÃ¼nlÃ¼k pozitif oranÄ± olumlu | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri olumlu,
-2,DEVA,69.95,V8 GÜÇLÜ,73.15,82.0,79.0,ZAYIF DNA,81.11,48.0,48.0,-2.16,BASE,65.55,3.0,21.0,47.55,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,ENERY,16.5,V8 GÜÇLÜ,73.3,76.0,93.0,ZAYIF DNA,77.93,32.0,48.0,-3.18,BASE,62.89,3.0,21.0,44.89,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,ORZAX,68.05,V8 İZLEME,71.77,85.0,76.0,ZAYIF DNA,69.17,40.0,64.0,-0.9,BASE,63.69,3.0,21.0,45.69,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+2,ENERY,16.7,V8 GÜÇLÜ,74.84,76.0,93.0,ZAYIF DNA,76.58,40.0,40.0,-1.17,BASE,65.0,0.0,21.0,44.0,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+3,AGESA,212.9,V8 GÜÇLÜ,73.0,80.0,88.0,ZAYIF DNA,82.93,36.0,40.0,-2.39,BASE,63.81,0.0,21.0,42.81,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif

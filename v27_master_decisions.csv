@@ -1,2 +1,4 @@
 ﻿v27_rank,symbol,v27_decision,v27_master_score,v27_reason,optimized_weight_pct,optimizer_score,portfolio_role,v22_signal_state,v22_signal_score,v24_state,v24_score,quality_score,reliability_class,consensus_score,risk_class,risk_score,regime,market_percentile,best_horizon_days,timing_confidence,expected_return,downside_20pct,upside_80pct,close,reference_price
-1,AGESA,ELE,37.45,V22 sinyal motoru adayı elemiş durumda,0.0,0.0,,ELE,51.34,TEYİT BEKLE,50.0,50.0,YENİ,48.64,ORTA,42.0,PANİK,97.85,1,84.13,0.45,-1.05,2.01,207.1,207.1
+1,ENERY,PASİF İZLEME,40.62,Canlı teyit yok ve toplam görünüm aktif takip için yeterli değil,0.0,0.0,,PASİF İZLEME,54.34,TEYİT BEKLE,50.0,50.0,YENİ,56.12,ORTA,31.0,YATAY,91.75,1,91.31,0.64,-1.63,2.67,16.7,16.7
+2,AGESA,ELE,38.84,Beklenen istatistiksel sonuç pozitif değil,0.0,0.0,,ELE,51.83,TEYİT BEKLE,50.0,50.0,YENİ,43.59,ORTA,30.0,YATAY,99.17,1,94.34,-0.23,-2.65,2.42,212.9,212.9
+3,ORZAX,ELE,35.93,V22 sinyal motoru adayı elemiş durumda,0.0,0.0,,ELE,47.66,TEYİT BEKLE,50.0,50.0,YENİ,46.83,ORTA,42.0,YATAY,98.84,1,80.58,0.33,-3.69,2.44,68.05,68.05

@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,AGESA,207.1,PANİK,91.47,14,97.85,83.43,PÄ°YASA LÄ°DERÄ°,86.12,85.45,75.41,84.21,61.35,V15 TEMKÄ°NLÄ° Ä°ZLEME,-3.0,64.53,V17 TEMKİNLİ İZLEME,Panik rejimi genel risk kesintisi | Panik rejiminde yüksek kalite | Panik rejiminde piyasa liderliği
-2,DEVA,69.95,PANİK,91.47,2,99.83,86.93,PÄ°YASA LÄ°DERÄ°,88.24,88.62,83.49,85.62,48.28,V15 ELE,-3.0,56.1,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde yüksek kalite | Panik rejiminde piyasa liderliği
-3,ENERY,16.5,PANİK,91.47,15,97.69,81.61,PÄ°YASA LÄ°DERÄ°,89.7,90.5,53.41,83.7,46.74,V15 ELE,-3.0,53.5,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde yüksek kalite | Panik rejiminde piyasa liderliği
+1,AGESA,212.9,YATAY,56.31,6,99.17,84.38,PÄ°YASA LÄ°DERÄ°,82.88,91.82,68.15,92.69,46.82,V15 ELE,4.0,61.34,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
+2,ORZAX,68.05,YATAY,56.31,8,98.84,84.11,PÄ°YASA LÄ°DERÄ°,89.64,94.67,81.73,59.3,46.51,V15 ELE,2.0,59.04,V17 TEMKİNLİ İZLEME,Yatay rejimde hacim birikimi
+3,ENERY,16.7,YATAY,56.31,51,91.75,74.3,PÄ°YASA LÄ°DERÄ°,78.89,89.03,47.46,71.38,47.34,V15 ELE,4.0,58.89,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı

@@ -1,9 +1,9 @@
 {
   "status": "ready",
-  "position_count": 1,
+  "position_count": 3,
   "cash_reserve_pct": 38.0,
   "invested_pct": 62.0,
-  "top_symbol": "AGESA",
-  "top_weight_pct": 62.0,
+  "top_symbol": "ENERY",
+  "top_weight_pct": 22.28,
   "version": "V20.3"
 }
