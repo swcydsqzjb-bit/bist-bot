@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,classification,v8_score,smart_money_score,institutional_score,dna_classification,dna_confidence,positive_rate_5d,hit_3pct_5d_rate,average_result_5d,weight_mode,raw_score,positive_bonus,risk_penalty,v14_score,v14_decision,positive_reasons,risk_reasons
-1,GENIL,4.77,V8 GÜÇLÜ,72.13,74.0,93.0,ZAYIF DNA,67.37,44.0,56.0,0.77,BASE,64.9,3.0,19.0,48.9,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | EMA20 mesafesi yÃ¼ksek
-2,SOKE,6.9,V8 İZLEME,67.43,79.0,68.0,ZAYIF DNA,74.6,44.0,48.0,-2.21,BASE,60.83,3.0,21.0,42.83,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,PETUN,8.7,V8 İZLEME,66.05,78.0,70.0,ZAYIF DNA,72.04,40.0,68.0,-2.85,BASE,60.24,3.0,21.0,42.24,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,AGESA,212.0,V8 GÜÇLÜ,81.99,89.0,94.0,KARISIK DNA,77.47,56.0,48.0,0.49,BASE,72.42,3.0,6.0,69.42,ONAYLI Ä°ZLEME,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k
+2,HALKB,39.24,V8 İZLEME,68.0,82.0,70.0,KARISIK DNA,79.46,52.0,64.0,-0.3,BASE,65.46,3.0,12.0,56.46,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif
+3,ENERY,17.12,V8 İZLEME,69.16,68.0,93.0,KARISIK DNA,76.34,60.0,52.0,-0.31,BASE,65.94,5.0,16.0,54.94,ELE,5 gÃ¼nlÃ¼k pozitif oranÄ± olumlu | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif | RSI yÃ¼ksek

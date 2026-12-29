@@ -1,16 +1,16 @@
 {
   "status": "ready",
-  "observation_count": 131,
+  "observation_count": 133,
   "symbol_count": 56,
-  "completed_1d_count": 125,
-  "completed_3d_count": 121,
+  "completed_1d_count": 129,
+  "completed_3d_count": 123,
   "completed_5d_count": 120,
   "completed_10d_count": 116,
   "completed_15d_count": 116,
-  "missed_opportunity_count": 39,
+  "missed_opportunity_count": 41,
   "successful_observation_count": 36,
-  "open_count": 6,
-  "in_progress_count": 9,
+  "open_count": 4,
+  "in_progress_count": 13,
   "completed_count": 116,
   "version": "V29.0"
 }

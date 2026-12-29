@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,GENIL,4.77,YATAY,75.3,4,99.5,85.67,PÄ°YASA LÄ°DERÄ°,94.24,85.35,86.37,70.17,48.13,V15 ELE,3.0,61.64,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı | Yatay rejimde hacim birikimi | Yatay rejimde aşırı momentum
-2,SOKE,6.9,YATAY,75.3,17,97.36,82.34,PÄ°YASA LÄ°DERÄ°,84.95,84.05,89.14,67.3,44.33,V15 ELE,2.0,56.97,V17 ELE,Yatay rejimde hacim birikimi
-3,PETUN,8.7,YATAY,75.3,9,98.68,83.61,PÄ°YASA LÄ°DERÄ°,81.72,89.36,90.59,69.65,43.5,V15 ELE,2.0,56.73,V17 ELE,Yatay rejimde hacim birikimi
+1,AGESA,212.0,PANİK,97.39,20,96.86,80.69,PÄ°YASA LÄ°DERÄ°,81.38,81.09,73.28,87.04,58.37,V15 TEMKÄ°NLÄ° Ä°ZLEME,-3.0,61.62,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde yüksek kalite | Panik rejiminde piyasa liderliği
+2,ENERY,17.12,PANİK,97.39,17,97.36,81.08,PÄ°YASA LÄ°DERÄ°,91.96,88.19,54.92,78.99,50.31,V15 ELE,-6.0,52.93,V17 ELE,Panik rejimi genel risk kesintisi | Panik rejiminde piyasa liderliği
+3,HALKB,39.24,PANİK,97.39,0,0.0,0.0,,0.0,0.0,0.0,0.0,50.07,V15 ELE,-8.0,28.05,V17 ELE,Panik rejimi genel risk kesintisi
