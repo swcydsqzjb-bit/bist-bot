@@ -1,15 +1,15 @@
 {
   "regime": "YATAY",
-  "regime_confidence": 56.31,
+  "regime_confidence": 75.3,
   "market_count": 606,
-  "breadth_1d_positive_pct": 88.45,
-  "breadth_5d_positive_pct": 33.83,
-  "breadth_20d_positive_pct": 26.24,
-  "above_ema20_pct": 21.78,
-  "median_return_1d": 2.47,
-  "median_return_5d": -1.83,
-  "median_return_20d": -7.05,
-  "median_rsi": 39.55,
+  "breadth_1d_positive_pct": 47.69,
+  "breadth_5d_positive_pct": 36.14,
+  "breadth_20d_positive_pct": 25.41,
+  "above_ema20_pct": 25.58,
+  "median_return_1d": 0.0,
+  "median_return_5d": -1.6,
+  "median_return_20d": -7.34,
+  "median_rsi": 45.06,
   "comparison_scope": "FULL_MARKET",
   "status": "ready",
   "candidate_file_status": "ready",
@@ -17,6 +17,6 @@
   "approved_count": 0,
   "strong_approved_count": 0,
   "approved_monitoring_count": 0,
-  "cautious_count": 3,
-  "eliminated_count": 0
+  "cautious_count": 1,
+  "eliminated_count": 2
 }

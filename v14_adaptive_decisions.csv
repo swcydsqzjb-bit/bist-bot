@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,classification,v8_score,smart_money_score,institutional_score,dna_classification,dna_confidence,positive_rate_5d,hit_3pct_5d_rate,average_result_5d,weight_mode,raw_score,positive_bonus,risk_penalty,v14_score,v14_decision,positive_reasons,risk_reasons
-1,ORZAX,68.05,V8 İZLEME,71.77,85.0,76.0,ZAYIF DNA,69.17,40.0,64.0,-0.9,BASE,63.69,3.0,21.0,45.69,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-2,ENERY,16.7,V8 GÜÇLÜ,74.84,76.0,93.0,ZAYIF DNA,76.58,40.0,40.0,-1.17,BASE,65.0,0.0,21.0,44.0,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,AGESA,212.9,V8 GÜÇLÜ,73.0,80.0,88.0,ZAYIF DNA,82.93,36.0,40.0,-2.39,BASE,63.81,0.0,21.0,42.81,ELE,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,GENIL,4.77,V8 GÜÇLÜ,72.13,74.0,93.0,ZAYIF DNA,67.37,44.0,56.0,0.77,BASE,64.9,3.0,19.0,48.9,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | EMA20 mesafesi yÃ¼ksek
+2,SOKE,6.9,V8 İZLEME,67.43,79.0,68.0,ZAYIF DNA,74.6,44.0,48.0,-2.21,BASE,60.83,3.0,21.0,42.83,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+3,PETUN,8.7,V8 İZLEME,66.05,78.0,70.0,ZAYIF DNA,72.04,40.0,68.0,-2.85,BASE,60.24,3.0,21.0,42.24,ELE,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif

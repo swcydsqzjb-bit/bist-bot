@@ -1,11 +1,11 @@
 {
   "status": "ready",
-  "new_observation_count": 3,
-  "latest_candidate_count": 3,
-  "history_count": 129,
-  "tracked_count": 1,
+  "new_observation_count": 2,
+  "latest_candidate_count": 2,
+  "history_count": 131,
+  "tracked_count": 0,
   "analysis_only_count": 2,
-  "top_symbol": "ENERY",
-  "top_decision": "PASİF İZLEME",
+  "top_symbol": "SOKE",
+  "top_decision": "ELE",
   "version": "V28.0"
 }

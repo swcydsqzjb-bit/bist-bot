@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,AGESA,212.9,YATAY,56.31,6,99.17,84.38,PÄ°YASA LÄ°DERÄ°,82.88,91.82,68.15,92.69,46.82,V15 ELE,4.0,61.34,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
-2,ORZAX,68.05,YATAY,56.31,8,98.84,84.11,PÄ°YASA LÄ°DERÄ°,89.64,94.67,81.73,59.3,46.51,V15 ELE,2.0,59.04,V17 TEMKİNLİ İZLEME,Yatay rejimde hacim birikimi
-3,ENERY,16.7,YATAY,56.31,51,91.75,74.3,PÄ°YASA LÄ°DERÄ°,78.89,89.03,47.46,71.38,47.34,V15 ELE,4.0,58.89,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı
+1,GENIL,4.77,YATAY,75.3,4,99.5,85.67,PÄ°YASA LÄ°DERÄ°,94.24,85.35,86.37,70.17,48.13,V15 ELE,3.0,61.64,V17 TEMKİNLİ İZLEME,Yatay rejimde kalite avantajı | Yatay rejimde hacim birikimi | Yatay rejimde aşırı momentum
+2,SOKE,6.9,YATAY,75.3,17,97.36,82.34,PÄ°YASA LÄ°DERÄ°,84.95,84.05,89.14,67.3,44.33,V15 ELE,2.0,56.97,V17 ELE,Yatay rejimde hacim birikimi
+3,PETUN,8.7,YATAY,75.3,9,98.68,83.61,PÄ°YASA LÄ°DERÄ°,81.72,89.36,90.59,69.65,43.5,V15 ELE,2.0,56.73,V17 ELE,Yatay rejimde hacim birikimi
