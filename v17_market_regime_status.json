@@ -1,15 +1,15 @@
 {
-  "regime": "PANİK",
-  "regime_confidence": 97.39,
+  "regime": "RALLİ",
+  "regime_confidence": 91.23,
   "market_count": 606,
-  "breadth_1d_positive_pct": 25.74,
-  "breadth_5d_positive_pct": 28.38,
-  "breadth_20d_positive_pct": 24.26,
-  "above_ema20_pct": 21.45,
-  "median_return_1d": -1.38,
-  "median_return_5d": -2.6,
+  "breadth_1d_positive_pct": 82.84,
+  "breadth_5d_positive_pct": 71.78,
+  "breadth_20d_positive_pct": 25.08,
+  "above_ema20_pct": 36.63,
+  "median_return_1d": 2.13,
+  "median_return_5d": 2.6,
   "median_return_20d": -7.67,
-  "median_rsi": 43.03,
+  "median_rsi": 47.06,
   "comparison_scope": "FULL_MARKET",
   "status": "ready",
   "candidate_file_status": "ready",
@@ -17,6 +17,6 @@
   "approved_count": 0,
   "strong_approved_count": 0,
   "approved_monitoring_count": 0,
-  "cautious_count": 0,
-  "eliminated_count": 3
+  "cautious_count": 2,
+  "eliminated_count": 1
 }

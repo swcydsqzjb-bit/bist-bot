@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,model_mode,v14_score,v14_decision,learned_component_score,dna_confidence,positive_rate_5d,average_result_5d,v15_score,v15_decision,v8_score,smart_money_score,institutional_score,dna_classification,positive_reasons,risk_reasons
-1,AGESA,212.0,LEARNED,69.42,ONAYLI Ä°ZLEME,50.63,77.47,56.0,0.49,58.37,V15 TEMKÄ°NLÄ° Ä°ZLEME,81.99,89.0,94.0,KARISIK DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k
-2,ENERY,17.12,LEARNED,54.94,ELE,43.96,76.34,60.0,-0.31,50.31,V15 ELE,69.16,68.0,93.0,KARISIK DNA,5 gÃ¼nlÃ¼k pozitif oranÄ± olumlu | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif | RSI yÃ¼ksek
-3,HALKB,39.24,LEARNED,56.46,ELE,42.97,79.46,52.0,-0.3,50.07,V15 ELE,68.0,82.0,70.0,KARISIK DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif
+1,ENERY,17.32,LEARNED,62.23,TEMKÄ°NLÄ° Ä°ZLEME,47.61,75.72,52.0,0.72,54.26,V15 ELE,76.45,79.0,93.0,KARISIK DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | RSI yÃ¼ksek
+2,MPARK,459.75,LEARNED,59.07,TEMKÄ°NLÄ° Ä°ZLEME,46.65,80.39,52.0,-1.5,52.71,V15 ELE,76.61,85.0,78.0,KARISIK DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif
+3,OZYSR,16.51,LEARNED,55.59,ELE,45.18,78.94,48.0,0.68,50.97,V15 ELE,72.22,76.0,86.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f

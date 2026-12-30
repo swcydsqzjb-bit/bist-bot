@@ -1,3 +1,4 @@
 ﻿v27_rank,symbol,v27_decision,v27_master_score,v27_reason,optimized_weight_pct,optimizer_score,portfolio_role,v22_signal_state,v22_signal_score,v24_state,v24_score,quality_score,reliability_class,consensus_score,risk_class,risk_score,regime,market_percentile,best_horizon_days,timing_confidence,expected_return,downside_20pct,upside_80pct,close,reference_price
-1,ENERY,PASİF İZLEME,39.08,Canlı teyit yok ve toplam görünüm aktif takip için yeterli değil,0.0,0.0,,PASİF İZLEME,52.41,TEYİT BEKLE,50.0,50.0,YENİ,51.71,ORTA,43.0,PANİK,97.36,5,89.04,2.54,-3.73,7.96,17.12,17.12
-2,AGESA,ELE,35.53,V22 sinyal motoru adayı elemiş durumda,0.0,0.0,,ELE,48.42,TEYİT BEKLE,50.0,50.0,YENİ,46.28,ORTA,46.0,PANİK,96.86,3,80.03,0.32,-2.47,2.46,212.0,212.0
+1,ENERY,PASİF İZLEME,43.91,Canlı teyit yok ve toplam görünüm aktif takip için yeterli değil,0.0,0.0,,PASİF İZLEME,60.28,TEYİT BEKLE,50.0,50.0,YENİ,50.03,DÜŞÜK,0.0,RALLİ,96.7,1,80.66,0.23,-1.89,2.04,17.32,17.32
+2,OZYSR,PASİF İZLEME,42.68,Canlı teyit yok ve toplam görünüm aktif takip için yeterli değil,0.0,0.0,,PASİF İZLEME,56.75,TEYİT BEKLE,50.0,50.0,YENİ,70.76,ORTA,27.0,RALLİ,81.85,1,90.05,0.1,-2.2,2.4,16.51,16.51
+3,MPARK,ELE,38.74,Beklenen istatistiksel sonuç pozitif değil,0.0,0.0,,ELE,51.94,TEYİT BEKLE,50.0,50.0,YENİ,48.45,DÜŞÜK,24.0,RALLİ,91.42,1,84.43,-0.63,-3.22,1.29,459.75,459.75
