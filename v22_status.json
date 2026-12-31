@@ -3,12 +3,12 @@
   "candidate_count": 3,
   "actionable_count": 0,
   "strong_confirmation_count": 0,
-  "waiting_count": 0,
-  "passive_count": 2,
+  "waiting_count": 1,
+  "passive_count": 1,
   "eliminated_count": 1,
-  "top_symbol": "ENERY",
-  "top_state": "PASİF İZLEME",
-  "top_score": 60.28,
+  "top_symbol": "AHGAZ",
+  "top_state": "TEYİT BEKLE",
+  "top_score": 63.89,
   "learning_bonus": 0.0,
   "version": "V22.1"
 }

@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,model_mode,v14_score,v14_decision,learned_component_score,dna_confidence,positive_rate_5d,average_result_5d,v15_score,v15_decision,v8_score,smart_money_score,institutional_score,dna_classification,positive_reasons,risk_reasons
-1,ENERY,17.32,LEARNED,62.23,TEMKÄ°NLÄ° Ä°ZLEME,47.61,75.72,52.0,0.72,54.26,V15 ELE,76.45,79.0,93.0,KARISIK DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | RSI yÃ¼ksek
-2,MPARK,459.75,LEARNED,59.07,TEMKÄ°NLÄ° Ä°ZLEME,46.65,80.39,52.0,-1.5,52.71,V15 ELE,76.61,85.0,78.0,KARISIK DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA karÄ±ÅÄ±k | Benzer Ã¶rneklerin ortalama sonucu negatif
-3,OZYSR,16.51,LEARNED,55.59,ELE,45.18,78.94,48.0,0.68,50.97,V15 ELE,72.22,76.0,86.0,ZAYIF DNA,%3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼,Market DNA zayÄ±f
+1,AHGAZ,51.4,LEARNED,78.69,GÃÃLÃ ONAY,44.91,74.6,72.0,1.54,58.78,V15 TEMKÄ°NLÄ° Ä°ZLEME,72.43,69.0,92.0,ORTA DNA,5 gÃ¼nlÃ¼k pozitif oranÄ± gÃ¼Ã§lÃ¼ | %3 hedef geÃ§miÅi gÃ¼Ã§lÃ¼ | Ortalama 5 gÃ¼nlÃ¼k getiri olumlu,
+2,TATGD,15.41,LEARNED,40.77,ELE,45.72,79.77,28.0,-4.13,45.16,V15 ELE,75.17,81.0,78.0,ZAYIF DNA,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif
+3,ATATP,191.0,LEARNED,38.45,ELE,44.14,83.0,28.0,-6.02,43.85,V15 ELE,69.77,76.0,82.0,ZAYIF DNA,,Market DNA zayÄ±f | Benzer Ã¶rneklerin ortalama sonucu negatif

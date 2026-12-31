@@ -1,5 +1,5 @@
 ﻿entry_decision,observation_count,completed_5d_count,completed_10d_count,completed_15d_count,positive_5d_rate,positive_10d_rate,positive_15d_rate,average_return_5d,average_return_10d,average_return_15d,missed_opportunity_count,successful_observation_count
-ELE,85,74,70,69,51.35,50.0,44.93,-0.84,-0.83,-2.92,33,29
-PASİF İZLEME,24,20,20,20,35.0,35.0,30.0,-2.38,-6.15,-7.73,4,4
-TEYİT BEKLE,24,24,24,24,25.0,16.67,16.67,-4.88,-8.03,-10.44,4,3
+ELE,86,76,70,69,52.63,50.0,44.93,-0.65,-0.83,-2.92,33,30
+PASİF İZLEME,25,20,20,20,35.0,35.0,30.0,-2.38,-6.15,-7.73,4,4
+TEYİT BEKLE,25,24,24,24,25.0,16.67,16.67,-4.88,-8.03,-10.44,4,3
 AKTİF İZLEME,3,3,3,3,0.0,66.67,0.0,-2.76,-1.04,-5.48,0,0
