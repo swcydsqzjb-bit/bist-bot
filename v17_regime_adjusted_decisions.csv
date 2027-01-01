@@ -1,4 +1,4 @@
 ﻿rank,symbol,close,regime,regime_confidence,market_rank,market_percentile,relative_strength_score,relative_class,momentum_percentile,trend_percentile,volume_percentile,quality_percentile,v15_score,v15_decision,regime_adjustment,v17_score,v17_decision,regime_reasons
-1,AHGAZ,51.4,RALLİ,100.0,123,79.87,64.21,GÃÃLÃ,59.24,90.07,32.35,65.34,58.78,V15 TEMKÄ°NLÄ° Ä°ZLEME,0.0,60.3,V17 TEMKİNLİ İZLEME,Rejim kaynaklı ek puan değişimi yok
-2,TATGD,15.41,RALLİ,100.0,36,94.22,74.89,PÄ°YASA LÄ°DERÄ°,67.87,87.12,64.31,78.75,45.16,V15 ELE,0.0,53.48,V17 ELE,Rejim kaynaklı ek puan değişimi yok
-3,ATATP,191.0,RALLİ,100.0,45,92.74,72.95,PÄ°YASA LÄ°DERÄ°,69.99,83.36,57.81,77.71,43.85,V15 ELE,0.0,52.0,V17 ELE,Rejim kaynaklı ek puan değişimi yok
+1,GSRAY,0.71,RALLİ,100.0,11,98.35,81.27,PÄ°YASA LÄ°DERÄ°,75.13,78.98,89.88,86.43,47.96,V15 ELE,8.0,65.29,V17 TEMKİNLİ İZLEME,Ralli rejiminde güçlü momentum | Ralli rejiminde hacim desteği
+2,ENERY,17.59,RALLİ,100.0,69,88.78,70.98,GÃÃLÃ,60.83,83.19,70.54,69.19,50.19,V15 ELE,3.0,59.01,V17 TEMKİNLİ İZLEME,Ralli rejiminde hacim desteği
+3,AVPGY,48.08,RALLİ,100.0,163,73.27,62.46,ORTA,41.01,62.66,69.39,92.53,50.77,V15 ELE,0.0,54.04,V17 ELE,Rejim kaynaklı ek puan değişimi yok

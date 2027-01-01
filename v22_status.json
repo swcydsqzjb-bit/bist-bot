@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "candidate_count": 3,
+  "candidate_count": 2,
   "actionable_count": 0,
   "strong_confirmation_count": 0,
   "waiting_count": 1,
-  "passive_count": 1,
+  "passive_count": 0,
   "eliminated_count": 1,
-  "top_symbol": "AHGAZ",
+  "top_symbol": "ENERY",
   "top_state": "TEYİT BEKLE",
-  "top_score": 63.89,
+  "top_score": 57.65,
   "learning_bonus": 0.0,
   "version": "V22.1"
 }
